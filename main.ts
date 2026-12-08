@@ -85,7 +85,6 @@ function main(): void {
     count: listed.length,
     invalid: invalid.length,
     duplicates,
-    generated_at: new Date().toISOString(),
   };
   mkdirSync(outDir, { recursive: true });
   writeFileSync(
